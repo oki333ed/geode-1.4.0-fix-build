@@ -69,7 +69,8 @@ jobs:
       uses: robinraju/release-downloader@v1.8
       with:
         repository: geode-sdk/cli
-        latest: true
+        tag: v2.6.2
+        latest: false
         fileName: '*-${{ matrix.config.id }}.zip'
         tarBall: false
         zipBall: false
